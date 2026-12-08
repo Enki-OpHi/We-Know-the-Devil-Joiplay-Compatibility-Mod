@@ -1,5 +1,6 @@
-First you should let the game run once, so Joiplay extracts the game files, once you do that you should see a folder called "scripts" and replace the wktd.js file. You can extract the zip on the directory where you have the game stored and it will go there on it's own 
+First you should download the game, open Joiplay, "add game", click the Game.exe on the game's folder, and let the game run once, so Joiplay extracts the game files, after you've seen the extraction screen from Joiplay and the game starts, showing nothing more than a black screen, you can open your preferred file manager, head over to where your game's folder is located (the one containing the executable) alongside a folder called "scripts", inside replace the wktd.js file. You can extract the zip on the route where you have the game stored and it will go there on it's own 
+(keep in mind that depending on where you downloaded it from, it can come with a plain game folder or a distribution package, usually containing the first folder alongside additional files, such as redist and readme's, you can delete those and just keep the one with the game files)
 
-MEGA DOWNLOAD LINK
+MEGA DOWNLOAD LINK:
 
-https://mega.nz/file/awY0hDQZ#0_kN8sIDYnh986KmPXEQ_apz6V17A8DdwaBWBqRd5LY
+https://mega.nz/file/WsxwBLLK#qpCKm02Il59oIXr9ChxVg2jGoy6dPEeMtuYNf6b-vSg
